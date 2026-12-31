@@ -55,7 +55,7 @@ const translations: Translations = {
   'hero.title2': { en: 'Languages', am: 'ቋንቋዎች' },
   'hero.title3': { en: '&', am: 'እና' },
   'hero.title4': { en: 'Technology', am: 'ቴክኖሎጂ' },
-  'hero.desc': { en: 'Master the ancient Geez script, excel in English, and build essential computer skills — all in one place.', am: 'ጥንታዊውን የጌዝ ጽሑፍ ይማሩ፣ በእንግሊዝኛ ይሻሻሉ፣ እና አስፈላጊ የኮምፒውተር ክህሎቶችን ይገንቡ — ሁሉም በአንድ ቦታ።' },
+  'hero.desc': { en: 'Master the ancient Geez script, excel in English, and build essential computer skills — all in one place.', am: 'ጥንታዊውን የግዕዝ ጽሑፍ ይማሩ፣ በእንግሊዝኛ ይሻሻሉ፣ እና አስፈላጊ የኮምፒውተር ክህሎቶችን ይገንቡ — ሁሉም በአንድ ቦታ።' },
   'hero.explore': { en: 'Explore Courses', am: 'ኮርሶችን ያስሱ' },
   'hero.learn': { en: 'Learn More', am: 'ተጨማሪ ይወቁ' },
   'hero.students': { en: 'Students', am: 'ተማሪዎች' },
@@ -64,7 +64,7 @@ const translations: Translations = {
   'about.tag': { en: 'About Us', am: 'ስለ እኛ' },
   'about.title1': { en: 'Empowering Communities Through', am: 'ማህበረሰቦችን ማስቻል በ' },
   'about.title2': { en: 'Education', am: 'ትምህርት' },
-  'about.desc1': { en: 'Geez English Digital Bridge is dedicated to preserving cultural heritage while preparing students for the modern world. We believe that mastering both ancient wisdom and contemporary skills creates well-rounded individuals ready to excel.', am: 'ጌዝ እንግሊዝ ዲጂታል ድልድይ ባህላዊ ቅርስን ለመጠበቅ እና ተማሪዎችን ለዘመናዊው ዓለም ለማዘጋጀት ቁርጠኛ ነው። ጥንታዊ ጥበብን እና ዘመናዊ ክህሎቶችን ማቀናጀት ሙሉ ግለሰቦችን ይፈጥራል።' },
+  'about.desc1': { en: 'Geez English Digital Bridge is dedicated to preserving cultural heritage while preparing students for the modern world. We believe that mastering both ancient wisdom and contemporary skills creates well-rounded individuals ready to excel.', am: 'ግዕዝ እንግሊዝ ዲጂታል ድልድይ ባህላዊ ቅርስን ለመጠበቅ እና ተማሪዎችን ለዘመናዊው ዓለም ለማዘጋጀት ቁርጠኛ ነው። ጥንታዊ ጥበብን እና ዘመናዊ ክህሎቶችን ማቀናጀት ሙሉ ግለሰቦችን ይፈጥራል።' },
   'about.desc2': { en: 'Our expert instructors combine traditional teaching methods with modern technology to deliver an engaging, effective learning experience for students of all ages and backgrounds.', am: 'የእኛ ባለሙያ አስተማሪዎች ባህላዊ የማስተማር ዘዴዎችን ከዘመናዊ ቴክኖሎጂ ጋር ያጣምራሉ። ለሁሉም ዕድሜ እና ዳራ ያላቸው ተማሪዎች ማራኪ፣ ውጤታማ የመማር ልምድ ያቀርባሉ።' },
   'about.f1': { en: 'Expert instructors with years of experience', am: 'ብዙ ዓመት ልምድ ያላቸው ባለሙያ አስተማሪዎች' },
   'about.f2': { en: 'Flexible schedules for working professionals', am: 'ለሚሰሩ ባለሙያዎች ተለዋዋጭ ሰሌዳዎች' },
@@ -334,7 +334,7 @@ function Hero() {
             </p>
 
             <p className="geez-text text-gold-light mb-8 opacity-90">
-              ጌዝ • English • Digital Skills
+              ግዕዝ • English • Digital Skills
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -527,7 +527,7 @@ function Services() {
     {
       icon: BookOpen,
       title: 'Geez Language',
-      subtitle: 'ጌዝ ቋንቋ',
+      subtitle: 'ግዕዝ ቋንቋ',
       description: 'Learn the ancient Geez script and its rich literary tradition. From basic alphabet to reading classical texts.',
       features: ['Geez Alphabet (ፊደል)', 'Reading & Writing', 'Classical Texts', 'Liturgical Studies'],
       color: 'from-amber-500 to-orange-600',
